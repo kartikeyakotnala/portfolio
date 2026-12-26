@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kartikeya Kotnala: Public policy, on the ground</title>
+<meta name="claude:search" content="The portfolio of Kartikeya Kotnala, a public policy professional. Visitors either play a side-scrolling pixel-art game through his career with an anime-style character, or scroll down for a quick overview with roles, a case study on villages in Uttarkashi, and links to published work.">
+<meta name="description" content="Kartikeya Kotnala works on public policy for small businesses, jobs and skills. Play his journey as a short game, or scroll for a quick overview.">
+<meta name="theme-color" content="#0b1226">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230b1226'/><path d='M10 11h12l2 14H8z' fill='%23ffd052'/><path d='M12 11V8h8v3' fill='none' stroke='%23ffa630' stroke-width='2.5'/></svg>">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<header id="top">
+<div id="game">
+  <canvas id="cv" aria-label="Side-scrolling game world"></canvas>
+  <div id="fade"></div>
+  <div id="hud" hidden>
+    <div class="plate"><b id="num">1</b><div><strong id="place"></strong><span id="role"></span></div></div>
+    <ol id="dots" aria-label="Strengths shown so far"></ol>
+    <div class="right"><button class="btn ghost snd" aria-pressed="false">Music: off</button></div>
+  </div>
+  <div id="pads" hidden>
+    <div><button id="bl" aria-label="Walk left"><svg viewBox="0 0 24 24"><path d="M16 4v16L5 12z"/></svg></button><button id="br" aria-label="Walk right"><svg viewBox="0 0 24 24"><path d="M8 4v16l11-8z"/></svg></button></div>
+    <button id="bu" aria-label="Jump"><svg viewBox="0 0 24 24"><path d="M4 16h16L12 5z"/></svg></button>
+  </div>
+  <p id="hint" role="status"></p>
+  <section id="dlg" hidden aria-live="polite">
+    <canvas id="face" width="240" height="240" aria-hidden="true"></canvas>
+    <div><div class="top"><h2 id="who">Kartikeya</h2><span id="tag" hidden></span></div><p id="say"></p><div id="map" hidden></div><div id="act"><button id="next" class="btn">Next</button><span id="links"></span></div></div>
+  </section>
+  <section id="title">
+    <h1>Kartikeya Kotnala</h1>
+    <p>I work on public policy for small businesses, jobs and skills: first in a Himalayan district, then across a state, now for the whole country.</p>
+    <button id="play"><span><b>Walk my journey</b><small>A 3-minute game</small></span><svg viewBox="0 0 48 32" aria-hidden="true"><path d="M2 12h24V2l20 14-20 14V20H2z"/></svg></button>
+  </section>
+  <a id="down" href="#overview"><span class="t">In a hurry? Scroll for a quick overview</span><span class="g">Scroll for overview</span><svg viewBox="0 0 32 20" aria-hidden="true"><path d="M2 2l14 14L30 2"/></svg></a>
+  <section id="end" hidden>
+    <h2>Thanks for walking with me</h2>
+    <p>Problem solving, creativity, planning, stakeholder consultation and policy recommendations: that's what I'd bring to your team.</p>
+    <nav><a class="btn" href="https://www.linkedin.com/in/kartikeyakotnala/" target="_blank" rel="noopener">Message me on LinkedIn</a><button class="btn" id="endFacts">See the overview</button><button class="btn ghost" id="again">Play again</button></nav>
+    <p class="off"><b>Off the clock:</b> I sing, work out and meditate regularly. I also read kundlis.</p>
+  </section>
+</div>
+</header>
+
+<main>
+<section id="overview">
+  <div class="wrap">
+    <h2>I understand problems through data and stakeholders, then shape the most feasible solution.</h2>
+    <p class="lead">I've worked inside a district office, on a state programme with KPMG, and now on national studies for the Ministry of MSME at CRISIL.</p>
+    <ul class="nums">
+      <li><a href="#r-mgnf"><b>80+</b>villages lost to migration, documented in my district plan</a></li>
+      <li><a href="#r-kpmg"><b>150</b>homestays brought onto a booking platform</a></li>
+      <li><a href="#r-crisil"><b>20,000</b>small businesses in a national survey I co-designed</a></li>
+      <li><a href="#r-crisil"><b>25+</b>policy recommendations on rural jobs and intellectual property</a></li>
+    </ul>
+  </div>
+</section>
+
+<section id="strengths">
+  <div class="wrap">
+    <h2>What I bring</h2>
+    <ul>
+      <li><h3>Problem solving</h3><p>I mapped 100+ sites in Uttarkashi to understand why villages were emptying, and found that tourism appeared to keep remote ones alive. For my capstone project, I correlated socio-economic conditions with crime data, district by district.</p><button data-s="solve">See the roles</button></li>
+      <li><h3>Creativity</h3><p>I designed a voter-engagement strategy that the District Magistrate recognised, built a startup's website, and wrote a book.</p><button data-s="make">See the roles</button></li>
+      <li><h3>Planning</h3><p>I wrote the Uttarkashi District Skill Development Plan, which the state government has published, and co-designed a national survey of 20,000 MSMEs.</p><button data-s="plan">See the roles</button></li>
+      <li><h3>Stakeholder consultation</h3><p>I aligned 14+ district departments on one plan, coordinated 20+ industry associations and 30+ agencies at KPMG, and contacted all 80 IP Facilitation Centres.</p><button data-s="people">See the roles</button></li>
+      <li><h3>Policy recommendations</h3><p>For the Ministry of MSME, I've developed 25+ recommendations: 17 on rural employment across seven sectors, from food processing to solar, and 10 on intellectual property, which were presented to the Secretary.</p><button data-s="policy">See the roles</button></li>
+    </ul>
+  </div>
+</section>
+
+<section id="journey">
+  <div class="wrap">
+    <h2>Where I've worked</h2>
+    <p class="sub">Pick a strength to see where I used it.</p>
+    <div id="chips" role="group" aria-label="Filter roles by strength"></div>
+    <div class="road">
+      <div class="rail" aria-hidden="true"><i id="done"></i><canvas id="walker" width="192" height="216"></canvas></div>
+      <ol id="roles">
+        <li id="r-crisil" data-k="solve policy people plan"><p class="when">October 2025 to now, Gurugram</p><h3>Research Analyst, CRISIL</h3>
+          <p>Policy studies for the Ministry of MSME, under the World Bank-supported RAMP programme.</p>
+          <details><summary>What I did</summary><ul><li>Led 3 analysts on a full report about creating jobs in rural and village industries. It makes 17 recommendations across food processing, textiles, paper and packaging, logistics, tourism, solar and electric vehicles.</li><li>Built that report on PLFS, ASI, ASUSE and Udyam data, stakeholder consultations and international best practice.</li><li>Wrote 10 more recommendations on making intellectual property easier and cheaper for MSMEs, presented to the Secretary, Ministry of MSME.</li><li>Contacted all 80 IP Facilitation Centres across several states. 25 answered the 20-question assessment I designed.</li><li>Co-designed the survey for a national study of 20,000 MSMEs and wrote its intellectual property section.</li></ul></details></li>
+        <li id="r-kpmg" data-k="solve people plan"><p class="when">April 2024 to October 2025, Dehradun</p><h3>Associate Consultant, KPMG</h3>
+          <p>SIDBI's Cluster Intervention Programme for tourism businesses, across all 13 districts of Uttarakhand.</p>
+          <details><summary>What I did</summary><ul><li>Led the work that brought 150 homestays on the Char Dham route onto an online booking platform. Participants reported 5 to 10% more off-season revenue.</li><li>Was the day-to-day contact for SIDBI and the Uttarakhand Tourism Development Board.</li><li>Coordinated 20+ industry associations, 30+ technical agencies and 5+ government institutions to deliver 10+ projects.</li><li>Mapped tourism businesses across the state and identified 10+ sub-sectors and what support each needs.</li><li>Designed training for 500+ hospitality workers and a mentoring programme for 50+ startups.</li></ul></details></li>
+        <li id="r-mgnf" data-k="solve make plan people"><p class="when">October 2021 to November 2023, Uttarkashi</p><h3>Mahatma Gandhi National Fellow, IIM Bangalore</h3>
+          <p>A two-year public policy fellowship under a World Bank-funded skilling programme, posted inside the district administration.</p>
+          <details open><summary>What I did</summary><ul><li>Drafted the <a href="https://rojgar.uk.gov.in/district-skill-development-plan/" target="_blank" rel="noopener">Uttarkashi District Skill Development Plan</a>, now published by the state government.</li><li>Aligned 14+ government departments and the sector skill councils on it. The plan targets 500+ hospitality entrepreneurs.</li><li>Ran a homestay pilot that raised yearly revenue by 33%.</li><li>Helped homestay owners get listed online. <a href="https://www.instagram.com/mgnf_iimb_/reel/CpAOZBtDnU2/" target="_blank" rel="noopener">Manmohan Shah talks about it here</a>.</li><li>Designed a strategy to tackle voter apathy in towns, recognised by the District Magistrate with a Certificate of Appreciation.</li></ul></details></li>
+        <li id="r-cppgg" data-k="policy"><p class="when">August to October 2023, Dehradun</p><h3>Policy Intern, Centre for Public Policy and Good Governance</h3>
+          <p>Drafted a policy brief on skilling in border districts, proposed measures for the state's Nutrition Policy, and supported the Sashakt Uttarakhand Roadmap 2030.</p></li>
+        <li id="r-ais" data-k="make"><p class="when">November 2020 to October 2021, Delhi</p><h3>Digital Marketer, AiSensy</h3>
+          <p>Built the company website for an early-stage startup, ran its social media and content, and contributed to growth strategy.</p></li>
+        <li id="r-pant" data-k=""><p class="when">2016 to 2020, Pantnagar</p><h3>B.Tech in Information Technology, Pantnagar University</h3>
+          <p>India's first agricultural university, known as the harbinger of the Green Revolution.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="case">
+  <div class="wrap">
+    <h2>Why do some villages go dark?</h2>
+    <div class="two">
+      <div id="valley"></div>
+      <div>
+        <p>In Uttarkashi, more than 80 villages were lost to migration in ten years. The reasons were mostly about work.</p>
+        <div class="bars"><p><span style="--w:78%"></span><b>78%</b> jobs and livelihood</p><p><span style="--w:17%"></span><b>17%</b> education</p></div>
+        <p>So I mapped 100+ sites, setting the empty villages against tourist spots. Many easy-to-reach villages lower down had emptied. Some remote ones in the north, where tourists go, had not.</p>
+        <p>My plan followed from that: build homestays in clusters around ghost villages and tourist spots, and train the owners.</p>
+        <p class="src">Figures: <a href="https://rojgar.uk.gov.in/district-skill-development-plan/" target="_blank" rel="noopener">District Skill Development Plan, 2022</a>, pages 15 and 18. The drawing is a simple illustration.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="proof">
+  <div class="wrap">
+    <h2>Check my work</h2>
+    <ul>
+      <li><a href="https://rojgar.uk.gov.in/district-skill-development-plan/" target="_blank" rel="noopener"><b>See my district plan</b><span>On the Government of Uttarakhand site. Look for Uttarkashi.</span></a></li>
+      <li><a href="https://www.google.com/maps/d/viewer?mid=17Po8lye6nY7vne2k6Fpe7OO765TSTdQI" target="_blank" rel="noopener"><b>Explore the village map</b><span>Ghost villages and tourist spots, on Google Maps.</span></a></li>
+      <li><a href="https://www.instagram.com/mgnf_iimb_/reel/CpAOZBtDnU2/" target="_blank" rel="noopener"><b>Watch Manmohan Shah's testimonial</b><span>I helped him list his homestay online. Video on Instagram.</span></a></li>
+      <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7431287217286787072/" target="_blank" rel="noopener"><b>Read about my capstone project</b><span>Socio-economic determinants of crime. MS in Data Science Management, on LinkedIn.</span></a></li>
+      <li><a href="https://www.iimb.ac.in/mgnf" target="_blank" rel="noopener"><b>About the fellowship</b><span>The programme's page at IIM Bangalore.</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section id="more">
+  <div class="wrap three">
+    <div><h2>Education</h2>
+      <dl><dt>MS, Data Science Management</dt><dd>IIM Indore and IIT Indore, 2023 to 2025. <a href="https://www.linkedin.com/feed/update/urn:li:activity:7431287217286787072/" target="_blank" rel="noopener">Capstone project: Socio-economic determinants of crime</a>. I correlated socio-economic variables with national crime data by district, to show how evidence can guide policy.</dd><dt>Certificate in Public Policy and Management</dt><dd>IIM Bangalore, through the fellowship, 2021 to 2023</dd><dt>B.Tech, Information Technology</dt><dd>G.B. Pant University, Pantnagar, 2016 to 2020</dd></dl><p>I speak English and Hindi.</p></div>
+    <div><h2>I wrote a book</h2><p><a href="https://www.amazon.in/dp/B0GM9G81GP" target="_blank" rel="noopener">The Coin: The Wealth of Afterlife</a> began as an unusual dream about what comes after.</p></div>
+    <div><h2>Off the clock</h2><p>I sing, work out and meditate regularly. I also read kundlis.</p></div>
+  </div>
+</section>
+
+<footer>
+  <h2>Let's talk</h2>
+  <p>The quickest way to reach me is LinkedIn.</p>
+  <nav><a class="btn solid" href="https://www.linkedin.com/in/kartikeyakotnala/" target="_blank" rel="noopener">Message me on LinkedIn</a><button class="btn" id="replay">Walk my journey</button></nav>
+</footer>
+</main>
+<button id="resume" class="btn solid" hidden>Back to the game</button>
+<script src="hero.js"></script>
+<script src="game.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
